@@ -44,12 +44,11 @@ export default function CurrentPage() {
     }, [index]);
 
     const current = [
-        { text: 'I\'ve slowly picked up Scala. And it has grown on me.' },
-        { text: 'I\'ve been enjoying summer break! (I even travelled this time around)' },
-        { text: 'I\'ve been catching up on sleep, this time for real' },
-        { text: 'I\'ve gotten the chance to work with Terraform and AWS infra... which is fun-ish?' },
-        { text: 'I\'ve played a good bit of Mahjong w/ friends/family' },
-        { text: 'I\'ve been impressed by Pi\'s agent harness' },
+        { text: 'I\'ve been sleeping in (it\'s winter break, after all)' },
+        { text: 'I\'ve tweaked my piano-ing technique (from bad to mid)' },
+        { text: 'I\'ve thought more about escape rooms than I ever thought I would' },
+        { text: 'I\'ve spent some time cooking w/ family!' },
+        { text: 'I\'ve gotten around to picking up ROS2 (finally...)' }
     ];
 
     return (
